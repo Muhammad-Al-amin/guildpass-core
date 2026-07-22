@@ -5,6 +5,8 @@ import {
   DecisionReason,
   RoleContext,
   Role,
+  RoleDefinition,
+  DelegatedGrant,
 } from "@guildpass/shared-types";
 import { resolveEffectiveRoles as originalResolveEffectiveRoles } from "./roles";
 import {
